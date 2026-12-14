@@ -1,0 +1,15 @@
+# Keil generated output and local settings
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
+*.o
+*.axf
+*.hex
+*.map
+*.d
+*.dep
+*.lnp
+*.iex
+*.build_log.htm
+*.base@*
